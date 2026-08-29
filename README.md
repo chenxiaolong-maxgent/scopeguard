@@ -26,4 +26,4 @@ npm run dev
 - 与报价匠 PRO 模板包组合购买：¥39
 - 品牌定制：¥99/次
 
-首批模板包需求请在 [¥19 早鸟登记](https://github.com/chenxiaolong-maxgent/scopeguard/issues/1) 留言。
+模板包已经完成，请在 [¥19 获取登记](https://github.com/chenxiaolong-maxgent/scopeguard/issues/1) 留言；登记不会自动扣款，确认支付后交付 ZIP。

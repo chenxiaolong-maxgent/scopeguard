@@ -1,5 +1,7 @@
 'use client';
 
+/* oxlint-disable nextjs/no-img-element -- The shared Vinext/Vite page serves one local static preview without a framework image optimizer. */
+
 import { useEffect, useMemo, useState } from 'react';
 import {
   ArrowRight,
@@ -200,20 +202,25 @@ export default function Home() {
           </section>
         </div>
 
-        <section className="mt-10 overflow-hidden rounded-[28px] border border-border bg-card shadow-[0_20px_60px_rgba(32,37,54,0.08)]">
-          <div className="grid lg:grid-cols-[1fr_auto]">
+        <section id="pro-pack" className="mt-10 overflow-hidden rounded-[28px] border border-border bg-card shadow-[0_20px_60px_rgba(32,37,54,0.08)]">
+          <div className="grid lg:grid-cols-[1fr_0.78fr_310px]">
             <div className="p-7 sm:p-10">
-              <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-secondary px-3 py-1 text-xs font-semibold text-secondary-foreground"><PackageOpen className="size-4" /> ScopeGuard PRO</div>
-              <h2 className="text-2xl font-semibold tracking-[-0.035em] sm:text-3xl">在线生成免费；可编辑 Word 模板包 ¥19。</h2>
-              <p className="mt-3 max-w-2xl text-sm leading-6 text-muted-foreground">包含设计、网站开发、顾问服务 3 套变更单模板。与报价匠 PRO 六行业报价模板组合购买 ¥39，品牌定制 ¥99/次。</p>
+              <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-secondary px-3 py-1 text-xs font-semibold text-secondary-foreground"><PackageOpen className="size-4" /> ScopeGuard PRO · 已完成</div>
+              <h2 className="text-2xl font-semibold tracking-[-0.035em] sm:text-3xl">在线生成免费；3 套可编辑 Word 模板已完成，¥19。</h2>
+              <p className="mt-3 max-w-2xl text-sm leading-6 text-muted-foreground">设计、网站开发、顾问服务各 1 份，每份 2 页。范围、费用、工期、付款、验收边界与双方签署一次写清。</p>
               <div className="mt-5 grid gap-2 text-sm sm:grid-cols-3">
-                {['3 套行业 Word 源文件', '中英双语条款与签署区', '字体、说明与商用授权'].map((item) => <div className="flex items-center gap-2" key={item}><Check className="size-4 text-primary" /> {item}</div>)}
+                {['3 份可编辑 Word 源文件', '共 6 页逐页质检', '字体、说明与团队商用授权'].map((item) => <div className="flex items-center gap-2" key={item}><Check className="size-4 text-primary" /> {item}</div>)}
               </div>
             </div>
+            <figure className="border-t border-border bg-muted/30 p-5 lg:border-l lg:border-t-0">
+              <img className="h-full min-h-52 w-full rounded-2xl border border-border bg-background object-cover shadow-sm" src="./pro-pack-preview.png" alt="ScopeGuard PRO 设计、网站开发、顾问服务三套 Word 需求变更单预览" width="1800" height="1200" loading="lazy" />
+              <figcaption className="mt-2 text-center text-[11px] text-muted-foreground">真实模板预览 · 完整源文件不公开</figcaption>
+            </figure>
             <div className="flex min-w-[310px] flex-col justify-center gap-3 border-t border-border bg-[#202a43] p-7 text-white lg:border-l lg:border-t-0">
               <Button size="lg" className="h-12 bg-accent px-6 text-accent-foreground hover:bg-accent/85" onClick={() => window.open('https://github.com/chenxiaolong-maxgent/scopeguard/issues/1', '_blank', 'noopener,noreferrer')}>
-                ¥19 早鸟登记 <ArrowRight />
+                ¥19 获取模板包 <ArrowRight />
               </Button>
+              <p className="text-center text-[11px] leading-5 text-white/65">先登记，不自动扣款；确认支付后交付 ZIP。</p>
               <a className="text-center text-xs text-white/60 underline-offset-4 hover:text-white hover:underline" href="https://chenxiaolong-maxgent.github.io/offerflow/#pro-pack" target="_blank" rel="noreferrer">查看 ¥39 组合包</a>
             </div>
           </div>
