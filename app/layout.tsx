@@ -24,13 +24,13 @@ export const metadata: Metadata = {
     title: 'ScopeGuard — 别再免费加需求',
     description: '3 分钟生成需求变更单，写清新增范围、费用与工期影响。',
     url: 'https://chenxiaolong-maxgent.github.io/scopeguard/',
-    images: [{ url: '/og.png', width: 1200, height: 630, alt: 'ScopeGuard 需求变更单生成器' }],
+    images: [{ url: 'https://chenxiaolong-maxgent.github.io/scopeguard/og.png', width: 1200, height: 630, alt: 'ScopeGuard 需求变更单生成器' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'ScopeGuard — 别再免费加需求',
     description: '3 分钟生成需求变更单，写清新增范围、费用与工期影响。',
-    images: ['/og.png'],
+    images: ['https://chenxiaolong-maxgent.github.io/scopeguard/og.png'],
   },
 };
 
